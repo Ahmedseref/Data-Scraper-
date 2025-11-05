@@ -1,0 +1,5 @@
+{
+  "name": "Power BI Table Scraper",
+  "description": "An application that uses AI to scrape data from images of Power BI tables and allows users to download the extracted data as an Excel file.",
+  "requestFramePermissions": []
+}
